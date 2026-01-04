@@ -1,0 +1,44 @@
+<html>
+<link rel="stylesheet" href="style.css">
+
+<body>
+<h1>🐍 Jogo da Cobrinha</h1>
+
+<p>Pontos: <span id="score">0</span></p>
+
+<label for="difficulty">Dificuldade:</label>
+<select id="difficulty">
+  <option value="easy">Fácil</option>
+  <option value="medium" selected>Médio</option>
+  <option value="hard">Difícil</option>
+  <option value="veryhard">Muito difícil</option>
+</select>
+
+<br><br>
+
+<button id="startBtn" onclick="startGame()">▶ Iniciar</button>
+
+
+<div id="gameOver" class="hidden">
+  <h2>💀 Game Over</h2>
+  <p>Sua pontuação: <span id="finalScore"></span></p>
+  <button onclick="startGame()">🔄 Jogar novamente</button>
+</div>
+
+<br>
+
+<canvas id="game" width="300" height="300"></canvas>
+
+<div id="controls">
+  <button onclick="setDirection('UP')">⬆️</button><br>
+  <button onclick="setDirection('LEFT')">⬅️</button>
+  <button onclick="setDirection('DOWN')">⬇️</button>
+  <button onclick="setDirection('RIGHT')">➡️</button>
+</div>
+
+
+<p>Use as setas do teclado</p>
+
+<script src="game.js"></script>
+</body>
+</html>
